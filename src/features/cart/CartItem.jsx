@@ -21,7 +21,7 @@ CartItem.propTypes = {
   item: PropTypes.shape({
     pizzaId: PropTypes.number.isRequired,
     name: PropTypes.string.isRequired,
-    quantity: PropTypes.string,
+    quantity: PropTypes.number,
     totalPrice: PropTypes.number.isRequired,
   }),
 };
